@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-02T16:06:13.653807+00:00",
+  "observed_at": "2026-12-03T12:39:26.071768+00:00",
   "players": {
     "10213": {
       "injury_status": null,
@@ -38,7 +38,7 @@
       "status": "Inactive"
     },
     "10235": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "10236": {
@@ -66,7 +66,7 @@
       "status": "Active"
     },
     "10879": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "10880": {
@@ -78,7 +78,7 @@
       "status": "Active"
     },
     "10885": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "10888": {
@@ -94,7 +94,7 @@
       "status": "Active"
     },
     "10898": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "10901": {
@@ -102,7 +102,7 @@
       "status": "Active"
     },
     "10905": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "10911": {
@@ -177,6 +177,10 @@
       "injury_status": null,
       "status": "Active"
     },
+    "11306": {
+      "injury_status": null,
+      "status": "Active"
+    },
     "11370": {
       "injury_status": null,
       "status": "Active"
@@ -202,7 +206,7 @@
       "status": "Active"
     },
     "11560": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "11562": {
@@ -242,7 +246,7 @@
       "status": "Active"
     },
     "11577": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "11579": {
@@ -254,8 +258,8 @@
       "status": "Active"
     },
     "11583": {
-      "injury_status": "IR",
-      "status": "Inactive"
+      "injury_status": null,
+      "status": "Active"
     },
     "11584": {
       "injury_status": null,
@@ -322,15 +326,15 @@
       "status": "Active"
     },
     "11626": {
-      "injury_status": null,
-      "status": "Active"
+      "injury_status": "IR",
+      "status": "Inactive"
     },
     "11627": {
       "injury_status": null,
       "status": "Active"
     },
     "11628": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "11630": {
@@ -342,7 +346,7 @@
       "status": "Active"
     },
     "11632": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "11635": {
@@ -406,7 +410,7 @@
       "status": "Active"
     },
     "11674": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "11678": {
@@ -497,6 +501,10 @@
       "injury_status": null,
       "status": "Active"
     },
+    "12473": {
+      "injury_status": null,
+      "status": "Active"
+    },
     "12474": {
       "injury_status": null,
       "status": "Active"
@@ -554,7 +562,7 @@
       "status": "Active"
     },
     "12495": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12496": {
@@ -578,7 +586,7 @@
       "status": "Active"
     },
     "12501": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12502": {
@@ -590,11 +598,11 @@
       "status": "Active"
     },
     "12505": {
-      "injury_status": "Questionable",
-      "status": "Active"
+      "injury_status": "IR",
+      "status": "Inactive"
     },
     "12506": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12507": {
@@ -606,7 +614,7 @@
       "status": "Inactive"
     },
     "12509": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12510": {
@@ -690,7 +698,7 @@
       "status": "Inactive"
     },
     "12540": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12541": {
@@ -742,11 +750,11 @@
       "status": "Active"
     },
     "12573": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12574": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12578": {
@@ -778,7 +786,7 @@
       "status": "Active"
     },
     "12631": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "12634": {
@@ -822,7 +830,7 @@
       "status": "Active"
     },
     "13075": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "13079": {
@@ -850,7 +858,7 @@
       "status": "Active"
     },
     "13272": {
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active"
     },
     "13273": {
@@ -878,7 +886,7 @@
       "status": "Active"
     },
     "13279": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "13281": {
@@ -926,7 +934,7 @@
       "status": "Active"
     },
     "13298": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "13299": {
@@ -938,7 +946,7 @@
       "status": "Active"
     },
     "13301": {
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active"
     },
     "13302": {
@@ -990,7 +998,7 @@
       "status": "Active"
     },
     "13320": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "13322": {
@@ -1082,7 +1090,7 @@
       "status": "Active"
     },
     "13370": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "13371": {
@@ -1226,7 +1234,7 @@
       "status": "Active"
     },
     "13453": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "13477": {
@@ -1298,7 +1306,7 @@
       "status": "Active"
     },
     "2216": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "2227": {
@@ -1322,7 +1330,7 @@
       "status": "Active"
     },
     "2393": {
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active"
     },
     "2449": {
@@ -1330,7 +1338,7 @@
       "status": "Active"
     },
     "2505": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "2617": {
@@ -1350,7 +1358,7 @@
       "status": "Active"
     },
     "3172": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "3198": {
@@ -1366,7 +1374,7 @@
       "status": "Active"
     },
     "3271": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "3286": {
@@ -1386,7 +1394,7 @@
       "status": "Active"
     },
     "3973": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "4017": {
@@ -1394,7 +1402,7 @@
       "status": "Inactive"
     },
     "4033": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "4034": {
@@ -1466,7 +1474,7 @@
       "status": "Active"
     },
     "4224": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "4413": {
@@ -1478,7 +1486,7 @@
       "status": "Inactive"
     },
     "4663": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "4718": {
@@ -1562,7 +1570,7 @@
       "status": "Active"
     },
     "5022": {
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active"
     },
     "5030": {
@@ -1638,7 +1646,7 @@
       "status": "Inactive"
     },
     "5857": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "5859": {
@@ -1666,7 +1674,7 @@
       "status": "Active"
     },
     "5892": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "5906": {
@@ -1686,11 +1694,11 @@
       "status": "Inactive"
     },
     "5944": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "5947": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "5960": {
@@ -1730,7 +1738,7 @@
       "status": "Active"
     },
     "6119": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "6125": {
@@ -1781,6 +1789,10 @@
       "injury_status": null,
       "status": "Active"
     },
+    "6451": {
+      "injury_status": null,
+      "status": "Active"
+    },
     "6485": {
       "injury_status": "IR",
       "status": "Inactive"
@@ -1802,7 +1814,7 @@
       "status": "Active"
     },
     "6783": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "6784": {
@@ -1830,7 +1842,7 @@
       "status": "Active"
     },
     "6799": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "6801": {
@@ -1909,6 +1921,10 @@
       "injury_status": null,
       "status": "Active"
     },
+    "6918": {
+      "injury_status": null,
+      "status": "Active"
+    },
     "6949": {
       "injury_status": null,
       "status": "Active"
@@ -1942,11 +1958,11 @@
       "status": "Active"
     },
     "7113": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "7136": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "7523": {
@@ -1962,7 +1978,7 @@
       "status": "Active"
     },
     "7527": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "7528": {
@@ -1994,8 +2010,8 @@
       "status": "Active"
     },
     "7567": {
-      "injury_status": "Questionable",
-      "status": "Active"
+      "injury_status": "IR",
+      "status": "Inactive"
     },
     "7569": {
       "injury_status": null,
@@ -2034,7 +2050,7 @@
       "status": "Active"
     },
     "7626": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "7627": {
@@ -2046,7 +2062,7 @@
       "status": "Active"
     },
     "7640": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "7641": {
@@ -2105,6 +2121,10 @@
       "injury_status": null,
       "status": "Active"
     },
+    "7812": {
+      "injury_status": null,
+      "status": "Active"
+    },
     "7828": {
       "injury_status": null,
       "status": "Active"
@@ -2114,7 +2134,7 @@
       "status": "Active"
     },
     "7921": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "8110": {
@@ -2206,7 +2226,7 @@
       "status": "Active"
     },
     "8150": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "8151": {
@@ -2234,7 +2254,7 @@
       "status": "Active"
     },
     "8172": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "8180": {

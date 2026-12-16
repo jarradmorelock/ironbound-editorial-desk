@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-16T19:56:15.988595+00:00",
+  "observed_at": "2026-12-16T20:18:59.197079+00:00",
   "players": {
     "10213": {
       "injury_status": null,
@@ -171,10 +171,6 @@
     },
     "11292": {
       "injury_status": "Questionable",
-      "status": "Active"
-    },
-    "11306": {
-      "injury_status": null,
       "status": "Active"
     },
     "11370": {
@@ -498,10 +494,6 @@
       "status": "Active"
     },
     "12469": {
-      "injury_status": null,
-      "status": "Active"
-    },
-    "12471": {
       "injury_status": null,
       "status": "Active"
     },
@@ -851,10 +843,6 @@
     },
     "13150": {
       "injury_status": "Questionable",
-      "status": "Active"
-    },
-    "13200": {
-      "injury_status": null,
       "status": "Active"
     },
     "13264": {
@@ -1265,10 +1253,6 @@
       "injury_status": null,
       "status": "Active"
     },
-    "13508": {
-      "injury_status": null,
-      "status": "Active"
-    },
     "13533": {
       "injury_status": "Out",
       "status": "Active"
@@ -1534,10 +1518,6 @@
       "status": "Active"
     },
     "4963": {
-      "injury_status": null,
-      "status": "Active"
-    },
-    "4967": {
       "injury_status": null,
       "status": "Active"
     },
@@ -2117,10 +2097,6 @@
       "injury_status": "IR",
       "status": "Inactive"
     },
-    "7679": {
-      "injury_status": null,
-      "status": "Active"
-    },
     "7694": {
       "injury_status": null,
       "status": "Active"
@@ -2280,10 +2256,6 @@
     "8188": {
       "injury_status": "IR",
       "status": "Inactive"
-    },
-    "8194": {
-      "injury_status": null,
-      "status": "Active"
     },
     "8205": {
       "injury_status": null,
@@ -2577,10 +2549,6 @@
       "injury_status": null,
       "status": null
     },
-    "CIN": {
-      "injury_status": null,
-      "status": null
-    },
     "CLE": {
       "injury_status": null,
       "status": null
@@ -2646,10 +2614,6 @@
       "status": null
     },
     "TB": {
-      "injury_status": null,
-      "status": null
-    },
-    "WAS": {
       "injury_status": null,
       "status": null
     }

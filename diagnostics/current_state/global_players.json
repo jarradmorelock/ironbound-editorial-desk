@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-17T17:14:20.835592+00:00",
+  "observed_at": "2026-12-17T21:11:18.519580+00:00",
   "players": {
     "10213": {
       "injury_status": null,
@@ -1002,7 +1002,7 @@
       "status": "Active"
     },
     "13320": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "13322": {
@@ -1226,7 +1226,7 @@
       "status": "Active"
     },
     "13424": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "13425": {
@@ -1246,7 +1246,7 @@
       "status": "Active"
     },
     "13482": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "13488": {
@@ -1566,7 +1566,7 @@
       "status": "Active"
     },
     "5022": {
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active"
     },
     "5030": {
@@ -1706,7 +1706,7 @@
       "status": "Active"
     },
     "5967": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "5991": {
@@ -1790,7 +1790,7 @@
       "status": "Active"
     },
     "6427": {
-      "injury_status": "Questionable",
+      "injury_status": null,
       "status": "Active"
     },
     "6485": {
@@ -1850,7 +1850,7 @@
       "status": "Active"
     },
     "6803": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "6804": {
@@ -2234,7 +2234,7 @@
       "status": "Inactive"
     },
     "8167": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "8168": {

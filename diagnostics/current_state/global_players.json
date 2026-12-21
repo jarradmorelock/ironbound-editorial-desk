@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-21T01:19:46.717029+00:00",
+  "observed_at": "2026-12-21T08:50:45.611279+00:00",
   "players": {
     "10213": {
       "injury_status": null,
@@ -1530,7 +1530,7 @@
       "status": "Active"
     },
     "4972": {
-      "injury_status": null,
+      "injury_status": "Questionable",
       "status": "Active"
     },
     "4981": {
@@ -1990,7 +1990,7 @@
       "status": "Active"
     },
     "7547": {
-      "injury_status": null,
+      "injury_status": "Out",
       "status": "Active"
     },
     "7553": {

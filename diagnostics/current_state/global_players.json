@@ -1,5 +1,5 @@
 {
-  "observed_at": "2027-01-02T02:43:46.322333+00:00",
+  "observed_at": "2027-01-02T09:05:38.160756+00:00",
   "players": {
     "10213": {
       "injury_status": null,
@@ -2095,7 +2095,7 @@
     },
     "7711": {
       "injury_status": "IR",
-      "status": "Active"
+      "status": "Inactive"
     },
     "7726": {
       "injury_status": null,
